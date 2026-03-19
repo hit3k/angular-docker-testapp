@@ -18,6 +18,34 @@ To run the app in a Docker container:
 
 3. Open your browser and navigate to `http://localhost` to see the app.
 
+## Pushing to GitHub
+
+To push the project to GitHub:
+
+1. Initialize Git (if not already done):
+   ```
+   git init
+   git branch -m main
+   ```
+
+2. Add and commit files:
+   ```
+   git add .
+   git commit -m "Initial commit: Basic Angular app in Docker"
+   ```
+
+3. Add the remote repository:
+   ```
+   git remote add origin https://github.com/hit3k/angular-docker-testapp
+   ```
+
+4. Push to GitHub:
+   ```
+   git push -u origin main
+   ```
+
+Note: Ensure you have Git configured with your credentials and the repository exists on GitHub. If using HTTPS, you may need a personal access token for authentication.
+
 ## Local Development
 
 If you prefer to run locally without Docker:
